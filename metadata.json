@@ -1,0 +1,9 @@
+{
+  "name": "Laranjinhas Pro",
+  "description": "Plataforma de gestão pedagógica avançada com IA, vídeo, voz e mapas.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
